@@ -17,3 +17,6 @@ tmp/
 .idea/
 *.swp
 .DS_Store
+
+# 发布打包产物
+dist/
